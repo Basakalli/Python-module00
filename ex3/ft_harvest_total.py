@@ -4,10 +4,6 @@ def ft_harvest_total():
     value = 0
     while days <= 3:
         value = input(f"Day {days} harvest: ")
-        if value.isdigit():
-            days+=1
-            total += int(value)
-        else:
-            print("please write a true value")
+        days += 1
+        total += int(value)
     print(f"Total harvest: {total}")
-    
